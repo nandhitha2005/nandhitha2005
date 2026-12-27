@@ -29,5 +29,6 @@
 | [🌍 Global Superstore Analytics](https://github.com/nandhitha2005/global-superstore-sales-analytics) | Sales analytics dashboard | Power BI · SQL · Excel · Python |
 | [👥 Customer Segmentation](https://github.com/nandhitha2005/Customer-Segmentation-using-RFM-K-Means) | 4,338 customers grouped into 3 segments | Python · Pandas · Scikit-learn |
 | [📈 Sales Data Analysis](https://github.com/nandhitha2005/Sales-Data-Analysis) | KPIs, regional and category insights | SQL · Excel |
+| [🧑‍💼 HR Analytics Dashboard](https://github.com/nandhitha2005/HR-Analytics-Dashboard) | Attrition analysis by department, overtime and age | Power BI · DAX · Power Query |
 
 <p align="center"><i>Thanks for visiting. Let's connect! 🤝</i></p>
