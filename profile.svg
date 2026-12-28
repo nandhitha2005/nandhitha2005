@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Segoe UI,Arial,sans-serif">
+<rect width="900" height="420" rx="20" fill="#080d1a"/>
+<rect x="20" y="20" width="860" height="120" rx="16" fill="#153e5f"/>
+<text x="48" y="72" font-size="40" font-weight="700" fill="#fff">Nandhitha P</text>
+<text x="50" y="101" font-size="18" fill="#7ff5df">Data Analyst | Business Analyst</text>
+<text x="50" y="126" font-size="16" fill="#dbe6f7">Python, SQL, Power BI, Excel. Open to entry-level roles.</text>
+<path d="M610 115L650 98L690 106L730 76L770 88L810 56L850 42" fill="none" stroke="#7ff5df" stroke-width="4"/>
+<g fill="#111a30" stroke="#233255">
+<rect x="20" y="150" width="276" height="70" rx="14"/><rect x="312" y="150" width="276" height="70" rx="14"/><rect x="604" y="150" width="276" height="70" rx="14"/>
+<rect x="20" y="230" width="422" height="82" rx="14"/><rect x="458" y="230" width="422" height="82" rx="14"/>
+<rect x="20" y="320" width="422" height="82" rx="14"/><rect x="458" y="320" width="422" height="82" rx="14"/>
+</g>
+<g font-size="28" font-weight="700" text-anchor="middle">
+<text x="158" y="182" fill="#7ff5df">4</text><text x="450" y="182" fill="#a99bff">541,909</text><text x="742" y="182" fill="#ffc46b">4,338</text>
+</g>
+<g font-size="13" fill="#aebbd4" text-anchor="middle">
+<text x="158" y="207">analytics projects</text><text x="450" y="207">retail rows in raw dataset</text><text x="742" y="207">customers segmented</text>
+</g>
+<g font-size="18" font-weight="700" fill="#fff">
+<text x="42" y="264">Global Superstore</text><text x="480" y="264">Customer Segmentation</text><text x="42" y="354">HR Analytics</text><text x="480" y="354">Sales Data Analysis</text>
+</g>
+<g font-size="13" fill="#aebbd4">
+<text x="42" y="294">Power BI, SQL, Python</text><text x="480" y="294">RFM and K-Means in Python</text><text x="42" y="384">Attrition analysis in Power BI</text><text x="480" y="384">Regional KPIs in SQL and Excel</text>
+</g>
+</svg>
